@@ -1,0 +1,28 @@
+Parameter	Value	Description
+HubToFlangeEdge	74	Overall distance from the inner hub reference to the outer edge of the restraining flange.
+Innerhub	26	Inner hub dimension. Do not change to accommodate the drying container.
+bushing_face	35	Radial location of the face where the interchangeable bushing seats.
+tread_pocket_width	4.75	Width of the thread receiving pocket.
+tread_pocket_height	15	Height/depth dimension of the thread receiving pocket.
+filiment_retaining_flange_thickness	4	Thickness of the filament-retaining flange.
+thread_ledge	4	Thickness of the ledge at the thread interface. Thickness of the ledge at the thread interface.ontroles where the seam is between parts
+
+section_clearance	0.25
+spool_width	60
+
+
+
+
+Thread Measurements
+thread_angle	60	Included angle of the thread profile, defining the angle between the thread flanks
+thread_height	1.75	Height/depth of the thread profile
+thread_root_width	4.25	Width of the thread at its base (root).
+thread_clearance_offset	0.4	Clearance offset applied to the mating thread geometry to adjust fit.
+female_thread_backing	2.9	thickness of material backing/supporting the thread in the upper part.
+thread_pitch	5
+thread_quantity	7
+thread_quantity_offset	6.5
+thread_start	3.25
+thread_lead_in_out	1
+thread_lead_in_out_cone_angle	-65
+thread_lead_in_out_cone_angle_mid	65
