@@ -1,5 +1,15 @@
 # Universal Refillable Spool System for 3D Printer Filament
 
+> # ⚠️ CRITICAL MATERIAL WARNING: DO NOT PUT PETG SPOOLS IN A FILAMENT DRYER
+>
+> **Do not use this printed spool, or any spool printed from PETG, in a filament dryer.**
+>
+> PETG can soften, creep, and deform under sustained heat and the load of a wound filament spool. A spool that appears rigid at room temperature may deform in a dryer, potentially preventing it from rotating and damaging the spool or filament.
+>
+> **Use a spool printed from a higher-temperature-resistant material that is suitable for the actual dryer temperature and duration.** Verify the material's heat resistance and the printed spool's design before use. Do not assume a material is safe just because another spool made from the same material survived a different drying cycle.
+>
+> This warning is based on a documented failure in which a PETG-printed spool softened/deformed in a filament dryer and developed a notch that prevented rotation.
+
 A modular, reusable spool system intended to make 3D-printer filament refills easier to use across different manufacturers and spool widths.
 
 ## Project Goals
@@ -44,4 +54,3 @@ Dimensions and geometry may change as testing progresses. Refer to the current F
 
 The thread-method tutorial being studied during development is by **MangoJelly Solutions**:
 https://youtu.be/Gd9F6gplsL4?is=k5Ef_MmIAr0k89dl
-
